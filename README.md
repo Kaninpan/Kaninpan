@@ -1,10 +1,10 @@
-<h1 align="left">Hello World 👋</h1>
+<h1 align="left">
+  
+# H E L L O &nbsp; W O R L D 👋
+  
+</h1>
 
-###
-
-<h2 align="left">About me</h2>
-
-###
+### About me
 
 <p align="left">My name is Kanin Armonsawatchai <br>A developer from Nakhon pathom TH<br>Former working as a Backend Developer(PHP) with experience as a Software Developer(JAVA)</p>
 
