@@ -9,7 +9,7 @@
 <p align="left">My name is Kanin Armonsawatchai <br>A developer from Nakhon pathom TH<br>Former working as a Backend Developer(PHP) with experience as a Software Developer(Java)</p>
 
 <p align="left">
-  <sub>Check out my repositories for more projects !</sub>
+  <sub><b>Check out my repositories for more projects !</b></sub>
 </p>
 
 ### Tech stack
