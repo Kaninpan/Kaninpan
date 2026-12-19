@@ -8,6 +8,10 @@
 
 <p align="left">My name is Kanin Armonsawatchai <br>A developer from Nakhon pathom TH<br>Former working as a Backend Developer(PHP) with experience as a Software Developer(JAVA)</p>
 
+<p align="left">
+  <sub>Check out my repositories for more projects !</sub>
+</p>
+
 ### Tech stack
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
