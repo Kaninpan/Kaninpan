@@ -8,9 +8,7 @@
 
 <p align="left">My name is Kanin Armonsawatchai <br>A developer from Nakhon pathom TH<br>Former working as a Backend Developer(PHP) with experience as a Software Developer(Java)</p>
 
-<p align="left">
-  <sub><b>Check out my repositories for more projects !</b></sub>
-</p>
+<p align="left"><sub><b><a href="https://github.com/Kaninpan?tab=repositories">Check out my repositories for more projects!</a></b></sub></p>
 
 ### Tech stack
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
